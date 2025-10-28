@@ -1,0 +1,76 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #88c999;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    overflow: auto; /* Ensures the float doesn't break layout */
+    background-color: #d8f3dc;
+    padding: 30px 20px;
+}
+
+/* 🌿 Floating image styling */
+/*.left-image {
+    float: left;
+    width: 40%;              /* Image takes 40% of the space */
+     /* Keeps it from getting too
+.hero-text {
+    overflow: hidden;        /* Keeps text aligned next to image */
+
+
+.hero-text h2 {
+    color: #2e8b57;
+}
+
+/* Content sections */
+.content {
+    padding: 40px 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.content h2 {
+    color: #2e8b57;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
